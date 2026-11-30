@@ -1,0 +1,20 @@
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+
+# Local encryption key cache (never commit)
+keys*.json
+
+# Backup files & extracted data
+*.mabk
+*_extracted/
+extracted/
+
+# IDE & temporary files
+.vs/
+*.user
+*.tmp
+*.log
+
+MabkExplorer - Copy.cs
